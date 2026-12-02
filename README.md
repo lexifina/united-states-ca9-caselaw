@@ -1,6 +1,6 @@
 # US case law: the United States Court of Appeals for the Ninth Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the Ninth Circuit, United States, which global-law reads at `united-states/ca9/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the United States Court of Appeals for the Ninth Circuit, United States, which global-law reads at `united-states/federal/ca9/caselaw/`.
 
 Every published opinion of the United States Court of Appeals for the Ninth Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 126,119 decisions from 1891-08-01 to the end of the source.
